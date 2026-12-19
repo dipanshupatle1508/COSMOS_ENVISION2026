@@ -1,0 +1,10 @@
+subsystem,channel,total_segments,anomaly_segments,anomaly_rate_pct,avg_duration,avg_std,sample_confidence
+Magnetometer (Attitude),CADC0872,546,131,23.99,228.8,1.9750066753550657e-05,Good
+Magnetometer (Attitude),CADC0873,593,105,17.71,220.6,1.9227067094234835e-05,Good
+Magnetometer (Attitude),CADC0874,194,69,35.57,442.6,1.749640116667616e-05,Good
+Photodiode (Sun/Light),CADC0884,158,0,0.0,368.9,0.2974811252207495,Good
+Photodiode (Sun/Light),CADC0886,11,3,27.27,175.9,0.19304316162396076,Low (<30 segs)
+Photodiode (Sun/Light),CADC0888,252,60,23.81,226.3,0.24677880017505485,Good
+Photodiode (Sun/Light),CADC0890,14,11,78.57,191.2,0.292395577528474,Low (<30 segs)
+Photodiode (Sun/Light),CADC0892,211,34,16.11,263.9,0.29831473786132906,Good
+Photodiode (Sun/Light),CADC0894,144,21,14.58,358.9,0.17993224889335424,Good
