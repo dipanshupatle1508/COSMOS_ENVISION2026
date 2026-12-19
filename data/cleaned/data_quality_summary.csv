@@ -1,0 +1,4 @@
+dataset,rows_before,rows_after,dtypes_verified,inf_before,inf_after,missing_before,missing_after,dupes_removed,timestamp_monotonic,timestamp_gaps,flatline_points,cleaning_method
+NASA_MSL,132046,132046,True,0,0,0,0,0,True,0,36551,"±inf->NaN, dedup, linear interp per split + ffill/bfill"
+NOAA_Kp_Live,57,57,True,0,0,0,0,0,True,0,0,"Parse UTC time, dedup, clip Kp [0,9], linear interp"
+ESA_OPSSAT_AD,2123,2123,True,0,0,0,0,0,N/A (segments),N/A (segments),N/A,"±inf->NaN, drop duplicates, median impute"

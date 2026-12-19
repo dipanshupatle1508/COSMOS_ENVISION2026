@@ -1,0 +1,14 @@
+source,parameter,expected_dtype,meaning
+NASA SMAP,ch_0 .. ch_24,float64,25 synchronized spacecraft telemetry & command channels (ch_0 = primary signal)
+NASA MSL,ch_0 .. ch_54,float64,55 synchronized Mars rover telemetry & command channels (ch_0 = primary signal)
+NASA SMAP/MSL,time_step,int64,Ordered relative time step (NASA arrays omit raw wall-clock timestamps)
+NASA SMAP/MSL,split,string,Chronological split: train (nominal) vs test (expert-labeled)
+NASA SMAP/MSL,is_anomaly,int64,"Ground-truth label on test split (1 = anomaly, 0 = normal)"
+NASA SMAP/MSL,any_missing_original,int64,Quality flag: 1 if any channel was originally NaN/±inf
+NASA SMAP/MSL,flatline_flag,int64,Quality flag: 1 if ch_0 stayed stuck/constant >= 10 steps
+NASA SMAP/MSL,"lag_1, lag_5, lag_10",float64,Past telemetry values for time-series modeling
+NASA SMAP/MSL,rolling_mean_20 / rolling_std_20,float64,20-step moving average and volatility
+NASA SMAP/MSL,z_score_vs_train / abs_z_score,float64,Deviation from TRAIN-only mean/std (zero data leakage)
+NOAA SWPC,time_tag,datetime64,UTC timestamp of geomagnetic K-index reading (3-hour cadence)
+NOAA SWPC,Kp / storm_level,float64/cat,"Planetary K-index (0 = calm, 9 = extreme solar storm) + bucket"
+ESA OPSSAT-AD,dataset.csv features,float64/int64,Statistical features + anomaly labels from real ESA OPS-SAT segments

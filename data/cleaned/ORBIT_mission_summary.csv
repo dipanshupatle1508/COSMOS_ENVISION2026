@@ -1,0 +1,3 @@
+spacecraft,n_channels,train_steps,test_steps,anomaly_events,anomaly_points,anomaly_rate_pct,flatline_points,missing_before,ch0_mean_test,ch0_std_test
+SMAP,25,135183,427617,67,54696,12.79,235495,0,-0.1799,0.7752
+MSL,55,58317,73729,36,7766,10.53,36551,0,0.2386,6.6265
